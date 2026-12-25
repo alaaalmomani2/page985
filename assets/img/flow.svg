@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220" role="img" aria-label="Flow">
+<rect width="760" height="220" rx="20" fill="#F7F5F2"/>
+<g font-family="sans-serif" font-size="15" text-anchor="middle" fill="#252525">
+<rect x="30" y="70" width="150" height="80" rx="16" fill="#fff" stroke="#EAE5DF" stroke-width="2"/><text x="105" y="116">Apps</text>
+<rect x="305" y="55" width="150" height="110" rx="16" fill="#B96F3D"/><text x="380" y="106" fill="#fff" font-weight="700">AppSentra</text><text x="380" y="130" fill="#fff" font-size="13">on your device</text>
+<rect x="580" y="70" width="150" height="80" rx="16" fill="#fff" stroke="#EAE5DF" stroke-width="2"/><text x="655" y="116">Internet</text></g>
+<path d="M182 110H291" stroke="#716B65" stroke-width="3" stroke-linecap="round"/><polygon points="303,110 291,103 291,117" fill="#716B65"/><path d="M457 110H566" stroke="#716B65" stroke-width="3" stroke-linecap="round"/><polygon points="578,110 566,103 566,117" fill="#716B65"/>
+<circle cx="520" cy="110" r="14" fill="#2E9E5B"/><path d="M513 110l5 5 9-10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="240" cy="110" r="14" fill="#D6403F"/><path d="M234 104l12 12M246 104l-12 12" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+</svg>
